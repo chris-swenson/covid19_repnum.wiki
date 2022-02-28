@@ -1,3 +1,9 @@
+# Method
+
+The case and death counts are sourced from the [Johns Hopkins COVID-19 Data Repository](https://github.com/CSSEGISandData/COVID-19). 
+
+I used the [epyestim](https://pypi.org/project/epyestim/) package to calculate the reproduction numbers. 
+
 # National
 
 Note that the deaths lag behind cases.
