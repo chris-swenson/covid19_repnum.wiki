@@ -35,7 +35,7 @@ The reproduction number appears to show the future trend in cases.
 
 # All States
 
-The first chart shows all of the state reproduction numbers on top of each other. The point here is to look for unusual patterns.
+The first chart shows all of the state reproduction numbers on top of each other. The point here is to look for unusual patterns. I call this a "rope" chart, since it looks like a bunch of strands of a rope, with, unfortunately, some of them pulled out.
 
 ![Reproduction Number in All States: "Rope" Plot](https://github.com/chris-swenson/covid19_repnum/blob/main/state_repnum_rope.png)
 
