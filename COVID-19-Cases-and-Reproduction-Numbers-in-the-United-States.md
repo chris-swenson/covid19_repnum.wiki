@@ -1,8 +1,23 @@
 # Method
 
-The case and death counts are sourced from the [Johns Hopkins COVID-19 Data Repository](https://github.com/CSSEGISandData/COVID-19). 
+The case and death counts are sourced from the [Johns Hopkins COVID-19 Data Repository](https://github.com/CSSEGISandData/COVID-19). Specifically, I aggregated cases within 7 days of each date, and then divided by 7. Thus, this is a 7-day average. 
 
-I used the [epyestim](https://pypi.org/project/epyestim/) package to calculate the reproduction numbers. 
+`select a.date`
+  `, round(sum(b.new_cases) / 7, 0) as new_cases`
+`from violet.covid19_us_state_new_jh a`
+`left join violet.covid19_us_state_new_jh b`
+`on b.date <= a.date`
+`and b.date >= a.date - 6`
+`group by a.date`
+`order by a.date`
+
+I used the [epyestim](https://pypi.org/project/epyestim/) package to calculate the reproduction numbers, based on the 7-day average calculated from the cases. Specifically, I used a 14-day smoothing window with a 7-day window size: 
+
+`covid19.r_covid(cases_natl, smoothing_window=14, r_window_size=7)`
+
+For some states, this did not work, so I used a 7-day smoothing window instead: 
+
+`covid19.r_covid(state_cases, smoothing_window=7, r_window_size=7)`
 
 # National
 
