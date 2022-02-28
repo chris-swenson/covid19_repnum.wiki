@@ -24,57 +24,160 @@ On the 02Feb2022 update, Alabama had an unusually large trend a few months back,
 
 Note that there are two y axes: the one on the left for the reproduction number, and the one on the right for new cases. The height of the reproduction number axis is limited to 3.0. The dates are required to start on or after 01Mar2020.
 
+## Alabama
 ![Alabama Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/alabama_repnum.png)
+
+## Alaska 
 ![Alaska Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/alaska_repnum.png)
+
+## Arizona
 ![Arizona Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/arizona_repnum.png)
+
+## Arkansas
 ![Arkansas Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/arkansas_repnum.png)
+
+## California
 ![California Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/california_repnum.png)
+
+## Colorado
 ![Colorado Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/colorado_repnum.png)
+
+## Connecticut
 ![Connecticut Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/connecticut_repnum.png)
+
+## Delaware
 ![Delaware Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/delaware_repnum.png)
+
+## District of Columbia
 ![District of Columbia Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/district_of_columbia_repnum.png)
+
+## Florida
 ![Florida Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/florida_repnum.png)
+
+## Georgia
 ![Georgia Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/georgia_repnum.png)
-![Hawaii Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/hawaii_repnum.png)
+
+## Hawai'i
+![Hawai'i Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/hawaii_repnum.png)
+
+## Idaho
 ![Idaho Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/idaho_repnum.png)
+
+## Illinois
 ![Illinois Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/illinois_repnum.png)
+
+## Indiana
 ![Indiana Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/indiana_repnum.png)
+
+## Iowa
 ![Iowa Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/iowa_repnum.png)
+
+## Kansas
 ![Kansas Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/kansas_repnum.png)
+
+## Kentucky
 ![Kentucky Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/kentucky_repnum.png)
+
+## Louisiana
 ![Louisiana Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/louisiana_repnum.png)
+
+## Maine
 ![Maine Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/maine_repnum.png)
+
+## Maryland
 ![Maryland Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/maryland_repnum.png)
+
+## Massachusetts
 ![Massachusetts Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/massachusetts_repnum.png)
+
+## Michigan
 ![Michigan Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/michigan_repnum.png)
+
+## Minnesota
 ![Minnesota Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/minnesota_repnum.png)
+
+## Mississippi
 ![Mississippi Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/mississippi_repnum.png)
+
+## Missouri
 ![Missouri Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/missouri_repnum.png)
+
+## Montana
 ![Montana Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/montana_repnum.png)
+
+## Nebraska
 ![Nebraska Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/nebraska_repnum.png)
+
+## Nevada
 ![Nevada Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/nevada_repnum.png)
+
+## New Hampshire
 ![New Hampshire Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/new_hampshire_repnum.png)
+
+## New Jersey
 ![New Jersey Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/new_jersey_repnum.png)
+
+## New Mexico
 ![New Mexico Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/new_mexico_repnum.png)
+
+## New York
 ![New York Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/new_york_repnum.png)
+
+## North Carolina
 ![North Carolina Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/north_carolina_repnum.png)
+
+## North Dakota
 ![North Dakota Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/north_dakota_repnum.png)
+
+## Ohio
 ![Ohio Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/ohio_repnum.png)
+
+## Oklahoma
 ![Oklahoma Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/oklahoma_repnum.png)
+
+## Oregon
 ![Oregon Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/oregon_repnum.png)
+
+## Pennsylvania
 ![Pennsylvania Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/pennsylvania_repnum.png)
+
+## Rhode Island
 ![Rhode Island Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/rhode_island_repnum.png)
+
+## South Carolina
 ![South Carolina Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/south_carolina_repnum.png)
+
+## South Dakota
 ![South Dakota Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/south_dakota_repnum.png)
+
+## Tennessee
 ![Tennessee Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/tennessee_repnum.png)
+
+## Texas
 ![Texas Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/texas_repnum.png)
+
+## Utah
 ![Utah Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/utah_repnum.png)
+
+## Vermont
 ![Vermont Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/vermont_repnum.png)
+
+## Virginia
 ![Virginia Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/virginia_repnum.png)
+
+## Washington
 ![Washington Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/washington_repnum.png)
+
+## West Virginia
 ![West Virginia Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/west_virginia_repnum.png)
+
+## Wisconsin
 ![Wisconsin Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/wisconsin_repnum.png)
+
+## Wyoming
 ![Wyoming Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/wyoming_repnum.png)
 
-# Dane County, WI Reproduction Number
+# County Reproduction Numbers
+
+## Dane County, WI Reproduction Number
 ![Wisconsin Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/wisconsin_dane_repnum.png)
