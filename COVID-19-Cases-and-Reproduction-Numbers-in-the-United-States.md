@@ -13,6 +13,8 @@ group by a.date
 order by a.date
 ```
 
+(TMI: My PostgreSQL server is named evergarden, with a database named violet.)
+
 I used the [epyestim](https://pypi.org/project/epyestim/) package to calculate the reproduction numbers, based on the 7-day average calculated from the cases. Specifically, I used a 14-day smoothing window with a 7-day window size: 
 
 `covid19.r_covid(cases_natl, smoothing_window=14, r_window_size=7)`
