@@ -20,7 +20,7 @@ On the 02Feb2022 update, Alabama had an unusually large trend a few months back,
 
 ![Reproduction Number in All States: Sparklines](https://github.com/chris-swenson/covid19_repnum/blob/main/state_repnum_sparks.png)
 
-Individual States
+# Individual States
 
 Note that there are two y axes: the one on the left for the reproduction number, and the one on the right for new cases. The height of the reproduction number axis is limited to 3.0. The dates are required to start on or after 01Mar2020.
 
@@ -76,5 +76,5 @@ Note that there are two y axes: the one on the left for the reproduction number,
 ![Wisconsin Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/wisconsin_repnum.png)
 ![Wyoming Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/wyoming_repnum.png)
 
-## Dane County, WI Reproduction Number
+# Dane County, WI Reproduction Number
 ![Wisconsin Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/wisconsin_dane_repnum.png)
