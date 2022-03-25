@@ -13,8 +13,6 @@ group by a.date
 order by a.date
 ```
 
-(TMI: My PostgreSQL server is named evergarden, with a database named violet.)
-
 I used the [epyestim](https://pypi.org/project/epyestim/) package to calculate the reproduction numbers, based on the 7-day average calculated from the cases. Specifically, I used a 14-day smoothing window with a 7-day window size: 
 
 `covid19.r_covid(cases_natl, smoothing_window=14, r_window_size=7)`
@@ -41,7 +39,7 @@ The first chart shows all of the state reproduction numbers on top of each other
 
 Here is the same data, but split into mini charts called sparklines.
 
-On the 02Feb2022 update, Alabama had an unusually large trend a few months back, making all of the charts very small, so I removed it. Please see the Alabama chart further below. Florida and Tennessee failed to generate reproduction numbers because they had been reporting the same number of cases for several days in a row, resulting in 0 new cases for those days. The reproduction number calculation method wasn't able to handle this.
+On the 02Feb2022 update, Alabama had an unusually large trend a few months back. Similarly, on the 24Mar2022 update, Nebraska had a very large trend recently. I changed the y axis to limit the impact of these large values. Please see the specific states for the full trend. The process failed to generate reproduction numbers for Florida and Washington because these states had been reporting the same number of cases for several days in a row, resulting in 0 new cases for those days.
 
 ![Reproduction Number in All States: Sparklines](https://github.com/chris-swenson/covid19_repnum/blob/main/state_repnum_sparks.png)
 
