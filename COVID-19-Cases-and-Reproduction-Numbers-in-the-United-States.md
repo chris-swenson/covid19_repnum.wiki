@@ -33,13 +33,13 @@ The reproduction number appears to show the future trend in cases.
 
 # All States
 
-The first chart shows all of the state reproduction numbers on top of each other. The point here is to look for unusual patterns. I call this a "rope" chart, since it looks like a bunch of strands of a rope, with, unfortunately, some of them pulled out.
+The first chart shows all of the state reproduction numbers on top of each other. The point here is to look for unusual patterns. I call this a "rope" chart, since it looks like a bunch of strands of a rope, with, unfortunately, some of them pulled out. On the 16Apr2022 update, it appears there has been quite drastic changes in some states, causing massive increases in the reproduction number. Keep in mind this may be related to data quality issues. The rope is fraying at the end!
 
 ![Reproduction Number in All States: "Rope" Plot](https://github.com/chris-swenson/covid19_repnum/blob/main/state_repnum_rope.png)
 
 Here is the same data, but split into mini charts called sparklines.
 
-On the 02Feb2022 update, Alabama had an unusually large trend a few months back. Similarly, on the 24Mar2022 update, Nebraska had a very large trend recently. I changed the y axis on the rope and sparkline charts to limit the impact of these large values. The process failed to generate reproduction numbers for Florida (again) and Washington. Floride is due to reporting the same number of cases for several days in a row, resulting in 0 new cases for those days. I have not investigated Washington.
+On the 02Feb2022 update, Alabama had an unusually large trend a few months back. Similarly, on the 24Mar2022 update, Nebraska had a very large trend recently. I changed the y axis on the rope and sparkline charts to limit the impact of these large values. In the 16Apr2022 update, the process failed to generate reproduction numbers for Florida (again), Washington (again), and New Hampshire. Florida is due to reporting the same number of cases for several days in a row, resulting in 0 new cases for those days. I have not investigated Washington nor New Hampshire.
 
 ![Reproduction Number in All States: Sparklines](https://github.com/chris-swenson/covid19_repnum/blob/main/state_repnum_sparks.png)
 
