@@ -39,7 +39,7 @@ The first chart shows all of the state reproduction numbers on top of each other
 
 Here is the same data, but split into mini charts called sparklines.
 
-On the 02Feb2022 update, Alabama had an unusually large trend a few months back. Similarly, on the 24Mar2022 update, Nebraska had a very large trend recently. I changed the y axis on the rope and sparkline charts to limit the impact of these large values. In the 16Apr2022 update, the process failed to generate reproduction numbers for Florida (again), Washington (again), and New Hampshire. Florida is due to reporting the same number of cases for several days in a row, resulting in 0 new cases for those days. I have not investigated Washington nor New Hampshire.
+On the 02Feb2022 update, Alabama had an unusually large trend a few months back. Similarly, on the 24Mar2022 update, Nebraska had a very large trend recently. I changed the y axis on the rope and sparkline charts to limit the impact of these large values. In the 21May2022 update, the reproduction number could not be calculated for several states, likely due to data issues, like repeating case counts from one day to the next.
 
 ![Reproduction Number in All States: Sparklines](https://github.com/chris-swenson/covid19_repnum/blob/main/state_repnum_sparks.png)
 
