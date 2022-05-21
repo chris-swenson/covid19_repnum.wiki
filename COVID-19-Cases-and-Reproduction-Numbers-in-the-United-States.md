@@ -5,8 +5,8 @@ The case and death counts are sourced from the [Johns Hopkins COVID-19 Data Repo
 ```
 select a.date
   , round(sum(b.new_cases) / 7, 0) as new_cases
-from violet.covid19_us_state_new_jh a
-left join violet.covid19_us_state_new_jh b
+from cv.new_state a
+left join cv.new_state b
 on b.date <= a.date
 and b.date >= a.date - 6
 group by a.date
