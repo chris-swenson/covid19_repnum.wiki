@@ -1,3 +1,16 @@
+# Introduction
+
+The spread of a disease can be measured in multiple ways. One way is to examine the counts of how many people get the disease over time. Another way is to calculate the "speed" of the spread of the disease. The reproduction number is one such measure, and it ranges from 0 to infinity. The meaning of the number is the number of people the disease spreads to for every one person who has the disease. 
+
+If the reproduction number were 2, that means 2 new people contract the disease for every 1 person who already has it. If the reproduction were 1, that means 1 person contracts the disease for every 1 person who already has it. Ideally, the reproduction number would be less than 1. If the reproduction number were 0.5, that means 1 new person contracts the disease for every 2 people who already have it. So it takes more infected people to spread it when the reproduction number is less than 1.
+
+| Reproduction Number | Currently Infected | Newly Infected |
+|---------------------|--------------------|----------------|
+| 3.0                 | 2                  | 6              |
+| 2.0                 | 2                  | 4              |
+| 1.0                 | 2                  | 2              |
+| 0.5                 | 2                  | 1              |
+
 # Method
 
 The case and death counts are sourced from the [Johns Hopkins COVID-19 Data Repository](https://github.com/CSSEGISandData/COVID-19). Specifically, I aggregated cases within 7 days of each date, and then divided by 7. Thus, this is a 7-day average. 
