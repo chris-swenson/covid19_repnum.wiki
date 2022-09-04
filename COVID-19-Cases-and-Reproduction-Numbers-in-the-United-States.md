@@ -38,7 +38,7 @@ For some states, this did not work, so I used a 7-day smoothing window instead:
 
 ## National
 
-Note that the deaths lag behind cases.
+Note that the deaths are plotted on the right y axis, are always less than cases, and lag behind cases.
 
 ![United States New Cases and Deaths](https://github.com/chris-swenson/covid19_repnum/blob/main/national_cases.png)
 
