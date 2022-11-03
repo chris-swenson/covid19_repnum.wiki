@@ -215,7 +215,7 @@ Note that there are two y axes: the one on the left for the reproduction number,
 ### Wyoming
 ![Wyoming Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/wyoming_repnum.png)
 
-## County Reproduction Numbers
+## Individual Counties
 
 ### Dane County, WI Reproduction Number
 ![Wisconsin Reproduction Number](https://github.com/chris-swenson/covid19_repnum/blob/main/wisconsin_dane_repnum.png)
